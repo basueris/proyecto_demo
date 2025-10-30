@@ -1,2 +1,4 @@
-"print('Hola Ingenier¡a de Software II')" 
+# -*- coding: utf-8 -*-
+
+"print('Hola IngenierÂ¡a de Software II')" 
 "print('Mensaje test')" 
